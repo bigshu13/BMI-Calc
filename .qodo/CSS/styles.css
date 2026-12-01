@@ -2,16 +2,16 @@ h1 {
   background-color: rgb(158, 255, 2);
   color: black;
   box-sizing: content-box;
-  justify-content: center;
-  align-content: center;
   border-width: 20px;
   padding: 15px;
-  width: 250px;
-  margin-left: 500px;
+  width: 400px;
+  margin: 30px auto 0;
+  text-align: center;
 }
 
 h2 {
   color: black;
+  text-align: center;
 }
 body {
   background-image: url("https://share.google/SSECfJzFRfDbomoT7");
@@ -21,9 +21,14 @@ body {
   background-color: rgb(158, 255, 2);
   width: 600px;
   height: 300px;
-  margin-top: 200px;
-  margin-left: 300px;
+  margin: 100px auto 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 10px;
 }

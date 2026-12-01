@@ -4,7 +4,7 @@
 function calculateBMI() {
   let height = document.getElementById("Height").value;
   let weight = document.getElementById("Weight").value;
-  let bmiError = "Credentials are wrong. Please reenter your info correctly";
+  let bmiError = "Credentials are wrong. Please re-enter your info correctly";
   let bmiUnder = "Underweight";
   let bmiNormal = "Normal Weight";
   let bmiOver = "OverWeight";
